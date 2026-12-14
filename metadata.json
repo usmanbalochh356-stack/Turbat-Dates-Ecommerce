@@ -1,0 +1,6 @@
+{
+  "name": "Turbat Harvest — Balochistan Dates Store",
+  "description": "Authentic dates sourced directly from the palm groves of Turbat, District Kech, Balochistan. Shop Begum Jangi, Muzawati, Aseel, Rabai, and gift boxes with nationwide Pakistan delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
